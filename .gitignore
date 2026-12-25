@@ -1,0 +1,4 @@
+data/
+results/admixture/
+*.log
+__pycache__/
