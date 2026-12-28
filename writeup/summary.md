@@ -20,7 +20,7 @@
    - Soft-assignment `k-means` clustering across top-10 PCs (`K=2..5`) cleanly resolves continental ancestry components at `K=3..4` and illustrates shared ancestry profiles across the five South Asian cohorts.
 4. **Targeted *HBB* Variant Check (`11:5240000-5260000`):**
    - **HbS (`rs334`, `11:5248232`, `T>A`):** `30/216` alleles in `YRI`; `0/978` across the five South Asian cohorts, `0/198` in `CEU`, `0/206` in `CHB`.
-   - **HbE (`rs33950507`, `11:5248155`, `C>G`):** `5/172` alleles in `BEB` and `1/204` in `STU`; `0` in all other groups.
+   - **HbE (`rs33950507`, `11:5248155`, `C>G`):** `3/206` alleles in `GIH`, `1/192` in `PJL` and `2/172` in `BEB`; `0` in `STU`, `ITU`, `CEU`, `CHB` and `YRI`.
    - **IVS-I-5 (`rs33915217`, `11:5248159`, `C>T`):** `0` alleles across all `799` individuals (`0/1598`).
 5. **Simulated GWAS & Stratification Control (`Figures 5 & 6`):**
    - **Causal trait (`PC1–PC5` covariates):** $\lambda_{GC} = 0.92$, `2` genome-wide significant SNPs ($p < 5 \times 10^{-8}$) at the planted locus.
